@@ -1,0 +1,9 @@
+#img-caption {
+margin: 15px 0 5px 0;
+} 
+#image {
+  max-width: 100%;
+}
+img {
+  display: block;
+}
